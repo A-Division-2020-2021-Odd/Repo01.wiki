@@ -28,6 +28,6 @@
 |3|Is it harmful for children|0-3 age prohibited |Objective|
 |4|What are the qualities of the machine?|non breakable and durable| Objective|
 |5|What are the dimensions of the machine?|L=2.5f B=1f h=2f|Constraints|
-|6|weight of the machine|2kgs|constraints|
-|7| what is the cost of a machine |Rs.4000| Constraints|
+|6| What weight of the machine?|2kgs|constraints|
+|7| what is the cost of a machine? |Rs.4000| Constraints|
  
