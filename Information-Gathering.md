@@ -20,11 +20,11 @@ Stacking or placing items one over another is a common task in many industrial a
 ## Components Required For Building Automatic Stacking Machine:
 |Sl.No|Components|Mechanism And Principle Identified|Images|
 |-----|----------|----------------------------------|------|
-|1|Arudino mega2560|Arduino is an open source micro controller which can be programmed Arduino Uno is an ATmega 328p Microcontroller based prototyping board.it processes the input data and give output commands.|
-|2|HC-05 Bluetooth Module|
-|3|Jumper Wires|Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.|
-|4|DC Motor|	Electrical machine which converts electrical energy in to mechanical chassis.For the Multidirectional Movement of the Petbot, So as to give the User a Pet pulls guiding experience.|
-|5|Servo Motor|A servo motor is a actuator that allow for precise control of angular or linear position, velocity and acceleration.Servo Motor can rotate the HCSR Module by 90 degrees in each direction|
+|1|Arudino mega2560|Arduino is an open source micro controller which can be programmed Arduino Uno is an ATmega 328p Microcontroller based prototyping board.it processes the input data and give output commands.|![image](https://5.imimg.com/data5/WK/KJ/MY-5859485/arduino-mega-2560-500x500.jpg)|
+|2|HC-05 Bluetooth Module|sfjkhdsgfjh|![image](https://5.imimg.com/data5/AK/TP/MY-9380557/bluetooth-module-hc-05-500x500.jpg)
+|3|Jumper Wires|Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.|![image](https://images-na.ssl-images-amazon.com/images/I/81iaEqYHO2L._SL1500_.jpg)|
+|4|DC Motor|	Electrical machine which converts electrical energy in to mechanical chassis.For the Multidirectional Movement of the Petbot, So as to give the User a Pet pulls guiding experience.|![image](https://potentiallabs.com/cart/image/cache/catalog/nov-dec/419viMKXWyL._SX425_-800x800.jpg)|
+|5|Servo Motor|A servo motor is a actuator that allow for precise control of angular or linear position, velocity and acceleration.Servo Motor can rotate the HCSR Module by 90 degrees in each direction|![image](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)|
 
 
 
