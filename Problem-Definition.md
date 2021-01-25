@@ -11,7 +11,7 @@
 ##  List of questions and answers
 |sl.no|Questions|Answers|Inference/Types|
 |-----|---------|-------|---------------|
-| 1   |How should the product appear?|Colorful and attractive|  Objective     |
+|1|How should the product appear?|Colorful and attractive|  Objective     |
 | 2   |What size should the block be?|L=1*5,B=1*5,H=1*5      | Constraint     |
 | 3   |What should be the weight of  | 3 grams               | Constraint     |
 |     |  each block                  |                       |                |
