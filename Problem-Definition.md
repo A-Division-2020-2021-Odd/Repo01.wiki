@@ -8,19 +8,26 @@
    - 
    -
    -
-##  List of questions and answers
+##  List of questions and answers for child
 |sl.no|Questions|Answers|Inference/Types|
 |-----|---------|-------|---------------|
 |1|How should the product appear?|Colorful and attractive|  Objective     |
-| 2   |What size should the block be?|L=1*5,B=1*5,H=1*5      | Constraint     |
-| 3   |What should be the weight of  | 3 grams               | Constraint     |
-|     |  each block                  |                       |                |
-| 4   |In what shape do you want to  | Rectangular ,Circular,| Function       |
-|     |  stack the building block    |    square             |                |
-| 5   |Where do you need it indoor   | indoor                | Objective      |
-|     |   or outdoor                 |                       |                |
+| 2   |What size should the block be?|L=1.5in B=1.5in H=1.5in     | Constraint     |
+| 3   |What should be the weight of each block  | 3 grams               | Constraint   |    
+| 4   |In what shape do you want to stack the building block | Rectangular ,Circular, square| Function   |
+| 5   |Where do you need it indoor or outdoor | indoor                | Objective     |          
 | 6   | Can I lift it or not ?       | yes u can lift it     | Function       |
-| 7   | How many building blocks do  | 10-20 blocks          | Function       |
-|     | you want to stack per minute |                       |                |
-| 8   | Durability of the building   | 1-2 years             | Function       |
-|     |  blocks                      |                       |                |
+| 7   | How many building blocks do you want to stack per minute  | 10-20 blocks          | Function       |
+| 8   | Durability of the building blocks  | 1-2 years             | Function       |
+
+##  List of questions and answers for parent
+|Sl.no| Question | Answer | Inference/Types|
+|-----|----------|--------|----------------|
+|1|how many ways machine can design blocks|2-3 ways |Function|
+|2|How machine works?|The machine can shift block from one place to place |Function|
+|3|Is it harmful for children|0-3 age prohibited |Objective|
+|4|What are the qualities of the machine?|non breakable and durable| Objective|
+|5|What are the dimensions of the machine?|L=2.5f B=1f h=2f|Constraints|
+|6|weight of the machine|2kgs|constraints|
+|7| what is the cost of a machine |Rs.4000| Constraints|
+ 
