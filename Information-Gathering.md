@@ -17,6 +17,16 @@ Stacking or placing items one over another is a common task in many industrial a
 ![image](https://systemtm.com/wp-content/uploads/2018/04/Thumbnail_Opti-Stack_3000_Vack_1000x800_New_2018.jpg)
 
 
+## Components Required For Building Automatic Stacking Machine:
+|Sl.No|Components|Mechanism And Principle Identified|Images|
+|-----|----------|----------------------------------|------|
+|1|Arudino mega2560|Arduino is an open source micro controller which can be programmed Arduino Uno is an ATmega 328p Microcontroller based prototyping board.it processes the input data and give output commands.|
+|2|HC-05 Bluetooth Module|
+|3|Jumper Wires|Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.|
+|4|DC Motor|	Electrical machine which converts electrical energy in to mechanical chassis.For the Multidirectional Movement of the Petbot, So as to give the User a Pet pulls guiding experience.|
+|5|Servo Motor|A servo motor is a actuator that allow for precise control of angular or linear position, velocity and acceleration.Servo Motor can rotate the HCSR Module by 90 degrees in each direction|
+
+
 
 
 ## Source Of Information
