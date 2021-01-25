@@ -36,3 +36,8 @@ The Information Regarding The Source Is Collected By The Following Source:
 * Internet
 * Subject Experts
 * Journals
+
+## Refrence:
+
+https://www.monk-conveyors.com/auto-stackers/
+https://www.youtube.com/watch?v=_B3gWd3A_SI&feature=youtu.be
