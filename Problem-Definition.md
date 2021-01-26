@@ -31,3 +31,15 @@
 |6| What weight of the machine?|2kgs|constraints|
 |7| what is the cost of a machine? |Rs.4000| Constraints|
  
+
+## 6.Consolidate the objectives for both users
+|Sl.no| List of objectives| user group| Write (common ,unique, contradictory)|
+|-----|-------------------|-----------|--------------------------------------|
+| 1 | The block must look attractive |child| Unique|
+| 2 | Non toxic block| child| unique|
+|3|the color of the block should not fade |child| unique|
+|4|0-3 age prohibited| parent |unique|
+|5|Non breakable| parent |unique|
+
+
+
