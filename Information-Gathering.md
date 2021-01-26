@@ -16,7 +16,6 @@ Stacking or placing items one over another is a common task in many industrial a
 
 ![image](https://systemtm.com/wp-content/uploads/2018/04/Thumbnail_Opti-Stack_3000_Vack_1000x800_New_2018.jpg)
 
-
 ## Components Required For Building Automatic Stacking Machine:
 |Sl.No|Components|Mechanism And Principle Identified|Images|
 |-----|----------|----------------------------------|------|
@@ -34,7 +33,6 @@ Stacking or placing items one over another is a common task in many industrial a
 |3.   | DC Motor    | 120 |
 |4.   | Jumper Wire | 100 |
 |5.   | Bluetooth Module | 350 |
-
 
 ## Source Of Information
 
