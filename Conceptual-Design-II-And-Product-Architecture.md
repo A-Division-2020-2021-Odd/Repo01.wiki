@@ -13,3 +13,5 @@
 |8.|Position The Block|
 |9.|Stack Vertically|
 |10.|Stack Horizontally|
+
+### 2.2 Function Tree 
