@@ -1,13 +1,16 @@
 # Need Statement : 
-   Tacking or placing items one over another is a common task in many industrial and household activities. Design a automatic stacking machine that automates mundane task so that manual effort can be reduced. Items like dominos, Lego blocks, etc can be considered for the prototype.
+   Stacking or placing items one over another is a common task in many industrial and household activities. Design a automatic stacking machine that automates mundane task so that manual effort can be reduced. Items like dominos, Lego blocks, etc can be considered for the prototype.
+
 ## List the users for your need statement : 
      1) Child
      2) Parent
+
 ## Where the solution be used?
    - Industries
    - 
    -
    -
+
 ##  List of questions and answers for child
 |sl.no|Questions|Answers|Inference/Types|
 |-----|---------|-------|---------------|
@@ -31,7 +34,6 @@
 |6| What weight of the machine?|2kgs|constraints|
 |7| what is the cost of a machine? |Rs.4000| Constraints|
  
-
 ## 6.Consolidate the objectives for both users
 |Sl.no| List of objectives| user group| Write (common ,unique, contradictory)|
 |-----|-------------------|-----------|--------------------------------------|
