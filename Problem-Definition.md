@@ -1,5 +1,5 @@
 # Need Statement : 
-   Automatic block stacking machine.
+   Tacking or placing items one over another is a common task in many industrial and household activities. Design a automatic stacking machine that automates mundane task so that manual effort can be reduced. Items like dominos, Lego blocks, etc can be considered for the prototype.
 ## List the users for your need statement : 
      1) Child
      2) Parent
