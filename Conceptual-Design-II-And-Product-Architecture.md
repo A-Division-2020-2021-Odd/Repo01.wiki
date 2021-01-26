@@ -15,3 +15,4 @@
 |10.|Stack Horizontally|
 
 ### 2.2 Function Tree 
+![Screenshot (13)](https://user-images.githubusercontent.com/76802765/105810723-7b843e80-5fd1-11eb-90e3-2bbad7d64a70.png)
