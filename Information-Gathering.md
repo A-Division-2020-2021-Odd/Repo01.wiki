@@ -26,7 +26,14 @@ Stacking or placing items one over another is a common task in many industrial a
 |4|DC Motor|	Electrical machine which converts electrical energy in to mechanical chassis.For the Multidirectional Movement of the Petbot, So as to give the User a Pet pulls guiding experience.|![image](https://potentiallabs.com/cart/image/cache/catalog/nov-dec/419viMKXWyL._SX425_-800x800.jpg)|
 |5|Servo Motor|A servo motor is a actuator that allow for precise control of angular or linear position, velocity and acceleration.Servo Motor can rotate the HCSR Module by 90 degrees in each direction|![image](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)|
 
-
+## Cost Estimation
+|Sl No| Components | Cost |
+|-----|------------|------|
+|1.   | Arduino Mega 2560 | 850 |
+|2.   | Servo Motor | 70 |
+|3.   | DC Motor    | 120 |
+|4.   | Jumper Wire | 100 |
+|5.   | Bluetooth Module | 350 |
 
 
 ## Source Of Information
