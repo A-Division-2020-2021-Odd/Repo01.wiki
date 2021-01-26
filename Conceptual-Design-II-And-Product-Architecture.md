@@ -1,5 +1,5 @@
 # Conceptual Design II And Product Architecture
-**2.1 Establishing functions** 
+## 2.1 Establishing functions 
 
 |SL.No|Functions|
 |-----|---------|
@@ -14,13 +14,14 @@
 |9.|Stack Vertically|
 |10.|Stack Horizontally|
 
+
 ## 2.2 Function Tree 
 ![Screenshot (13)](https://user-images.githubusercontent.com/76802765/105810723-7b843e80-5fd1-11eb-90e3-2bbad7d64a70.png)
 
 ## 2.3 Function Clustering
 ![Screenshot (15)](https://user-images.githubusercontent.com/76802765/105811965-63152380-5fd3-11eb-8e6d-996a2d9b9e31.png)
 
-###2.3.1 Sub Systems Identified :
+### 2.3.1 Sub Systems Identified :
 1. Interface Unit
 2. Sensing Unit
 3. Motion Control Unit
