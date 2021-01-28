@@ -6,8 +6,8 @@
      2) Parent
 
 ## Where the solution be used?
-   - Industries
-   - 
+   - Home
+   - Play school
    -
    -
 
