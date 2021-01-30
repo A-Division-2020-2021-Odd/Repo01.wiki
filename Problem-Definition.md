@@ -47,7 +47,7 @@
 # 7. Consolidate the Constraints for both the users
 |Sl.No|List all constraints|User group|Write (Common,Unique,Contradictory)|
 |-----|--------------------|----------|-----------------------------------|
-|1|Block contains- L=3inch,H=1inch,B=1.5inch|Parent,Child|Contradictory|
+|1|Block contains- L=1.5inch,H=1.5inch,B=1.5inch|Parent,Child|Contradictory|
 |2|Each block must contain 3gm weight|Parent,Child|Common|
 |3|Price of the pack (Rs 250)|Parent|Unique|
 |4|The machine weight 2kg|Parent|Unique|
@@ -62,3 +62,10 @@
 |3|Can be used as indoor/outdoors|Parent,Child|Common|
 |4|Desirable design can be made|Parent|Unique|
 |5|The machine can move gently|Parent|Unique|
+
+
+Objective: Design a automatic block building stacking machine for small children in which block must be attractive, colour of the block must not fade, there should be no health effect and machine should not break easily
+
+Constraints: Machine has dimensions of L=1.5ft B=1.5ft H=1.5ft. Machine weight must not exceed 2kg the cost of machine is 4000INR. Blocks have the dimensions of L=1.5inch, B=1.5 inch, H=1.5inch. Each block must have weight of 3gram. A 3year old child will play with the block
+
+Function: The machine must gently lift each block and shift it to desirable place as programmed. It can stack 10-15 blocks per minute. Machine is suitable for indoor and outdoor use
