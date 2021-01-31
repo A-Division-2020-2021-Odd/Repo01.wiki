@@ -44,7 +44,7 @@
 |5|Non breakable| parent |unique|
 
 
-# 7. Consolidate the Constraints for both the users
+## 7. Consolidate the Constraints for both the users
 |Sl.No|List all constraints|User group|Write (Common,Unique,Contradictory)|
 |-----|--------------------|----------|-----------------------------------|
 |1|Block contains- L=1.5inch,H=1.5inch,B=1.5inch|Parent,Child|Contradictory|
@@ -54,7 +54,7 @@
 |5|Dimensions of machine L=1.5ft,H=1.5ft,B=1.5ft|Parent|Unique|
 
 
-# 8.Consolidate the Functions for both the users
+## 8.Consolidate the Functions for both the users
 |Sl.No|List all functions|User group|Write (Common,Unique,Contradictory)|
 |-----|------------------|----------|-----------------------------------|
 |1|10-12 blocks stacked per minute|Child|Unique|
@@ -63,6 +63,7 @@
 |4|Desirable design can be made|Parent|Unique|
 |5|The machine can move gently|Parent|Unique|
 
+## Problem Solving
 
 Objective: Design a automatic block building stacking machine for small children in which block must be attractive, colour of the block must not fade, there should be no health effect and machine should not break easily
 
