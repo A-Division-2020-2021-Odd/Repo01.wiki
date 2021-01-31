@@ -6,13 +6,14 @@
 |1.|Switch ON and OFF|
 |2.|Read Input|
 |3.|Display Options|
-|4.|Sense Block|
-|5.|Pick The Block|
-|6.|Hold The Block|
-|7.|Move And Shift The Block|
-|8.|Position The Block|
-|9.|Stack Vertically|
-|10.|Stack Horizontally|
+|4.|Play Spond After Stacking|
+|5.|Sense Block|
+|6.|Pick The Block|
+|7.|Hold The Block|
+|8.|Move And Shift The Block|
+|9.|Position The Block|
+|10.|Stack Vertically|
+|11.|Stack Horizontally|
 
 
 ## 2.2 Function Tree 
