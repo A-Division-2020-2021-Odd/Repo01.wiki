@@ -1,5 +1,7 @@
-# Need Statement : 
-   Stacking or placing items one over another is a common task in many industrial and household activities. Design a automatic stacking machine that automates mundane task so that manual effort can be reduced. Items like dominos, Lego blocks, etc can be considered for the prototype.
+# 1.Problem Definition
+
+### Need Statement: 
+Stacking or placing items one over another is a common task in many industrial and household activities. Design a automatic stacking machine that automates mundane task so that manual effort can be reduced. Items like dominos, Lego blocks, etc can be considered for the prototype.
 
 ## List the users for your need statement : 
      1) Child
@@ -11,7 +13,7 @@
    -
    -
 
-##  List of questions and answers for child
+##  1.1 List of questions and answers for child
 |sl.no|Questions|Answers|Inference/Types|
 |-----|---------|-------|---------------|
 |1|How should the product appear?|Colorful and attractive|  Objective     |
@@ -23,7 +25,7 @@
 | 7   | How many building blocks do you want to stack per minute  | 10-20 blocks          | Function       |
 | 8   | Durability of the building blocks  | 1-2 years             | Function       |
 
-##  List of questions and answers for parent
+## 1.2 List of questions and answers for parent
 |Sl.no| Question | Answer | Inference/Types|
 |-----|----------|--------|----------------|
 |1|how many ways machine can design blocks|2-3 ways |Function|
@@ -34,7 +36,7 @@
 |6| What weight of the machine?|2kgs|constraints|
 |7| what is the cost of a machine? |Rs.4000| Constraints|
  
-## 6.Consolidate the objectives for both users
+## 1.3 Consolidate the objectives for both users
 |Sl.no| List of objectives| user group| Write (common ,unique, contradictory)|
 |-----|-------------------|-----------|--------------------------------------|
 | 1 | The block must look attractive |child| Unique|
@@ -44,7 +46,7 @@
 |5|Non breakable| parent |unique|
 
 
-## 7. Consolidate the Constraints for both the users
+## 1.4 Consolidate the Constraints for both the users
 |Sl.No|List all constraints|User group|Write (Common,Unique,Contradictory)|
 |-----|--------------------|----------|-----------------------------------|
 |1|Block contains- L=1.5inch,H=1.5inch,B=1.5inch|Parent,Child|Contradictory|
@@ -54,7 +56,7 @@
 |5|Dimensions of machine L=1.5ft,H=1.5ft,B=1.5ft|Parent|Unique|
 
 
-## 8.Consolidate the Functions for both the users
+## 1.5 Consolidate the Functions for both the users
 |Sl.No|List all functions|User group|Write (Common,Unique,Contradictory)|
 |-----|------------------|----------|-----------------------------------|
 |1|10-12 blocks stacked per minute|Child|Unique|
@@ -63,7 +65,7 @@
 |4|Desirable design can be made|Parent|Unique|
 |5|The machine can move gently|Parent|Unique|
 
-## Problem Solving
+## 1.6 Problem Solving
 
 Objective: Design a automatic block building stacking machine for small children in which block must be attractive, colour of the block must not fade, there should be no health effect and machine should not break easily
 
