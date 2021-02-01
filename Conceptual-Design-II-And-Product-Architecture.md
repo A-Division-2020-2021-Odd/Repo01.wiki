@@ -47,8 +47,9 @@
 
 
 ### 2.5.4 Concept 4
+![Screenshot (25)](https://user-images.githubusercontent.com/76802765/106415063-2edab080-6474-11eb-9061-5c9073358a48.png)
 
-![Screenshot_20210131-204647_WhatsApp](https://user-images.githubusercontent.com/76802765/106388797-251a6400-6406-11eb-83e9-71404b245e12.jpg)
+
 
 
 
