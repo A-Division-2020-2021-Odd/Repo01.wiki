@@ -35,7 +35,7 @@ Stacking or placing items one over another is a common task in many industrial a
 |5|What are the dimensions of the machine?|L=1.5ft, B=1.5ft, h=1.5ft|Constraints|
 |6| What weight of the machine?|2kgs|constraints|
 |7| what is the cost of a machine? |Rs.4000| Constraints|
- 
+
 ## 1.3 Consolidate the objectives for both users
 |Sl.no| List of objectives| user group| Write (common ,unique, contradictory)|
 |-----|-------------------|-----------|--------------------------------------|
@@ -67,8 +67,8 @@ Stacking or placing items one over another is a common task in many industrial a
 
 ## 1.6 Problem Solving
 
-Objective: Design a automatic block building stacking machine for small children in which block must be attractive, colour of the block must not fade, there should be no health effect and machine should not break easily
+Objective: Design a automatic block stacking machine for small children in which block must be attractive, colour of the block must not fade, there should be no health effect and machine should not break easily
 
-Constraints: Machine has dimensions of L=1.5ft B=1.5ft H=1.5ft. Machine weight must not exceed 2kg the cost of machine is 4000INR. Blocks have the dimensions of L=1.5inch, B=1.5 inch, H=1.5inch. Each block must have weight of 10gram. A 3year old child will play with the block
+Constraints: Machine has dimensions of L=1.5ft B=1.5ft H=1.5ft. Machine weight must not exceed 2kg the cost of machine should not exceed 4000INR. Blocks have the dimensions of L=1.5inch, B=1.5 inch, H=1.5inch. Each block must have weight of 10gram. A 3-5 year old child will play with the block.
 
-Function: The machine must gently lift each block and shift it to desirable place as programmed. It can stack 10-15 blocks per minute. Machine is suitable for indoor and outdoor use
+Function: The machine must gently lift each block and shift it to desirable place as programmed. It can stack 10-15 blocks per minute. The machine should display option to stack vertically or horizontally. Machine is suitable for indoor and outdoor use
