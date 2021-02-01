@@ -38,6 +38,7 @@
 
 
 ### 2.5.2 Concept 2
+![Screenshot (24)](https://user-images.githubusercontent.com/76802765/106411596-a5bf7b80-646b-11eb-94aa-2117fea938e5.png)
 
 
 ### 2.5.3 Concept 3
