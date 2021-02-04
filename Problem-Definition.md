@@ -10,9 +10,7 @@ Stacking or placing items one over another is a common task in many industrial a
 ## Where the solution be used?
    - Home
    - Play school
-   -
-   -
-
+   
 ##  1.1 List of questions and answers for child
 |sl.no|Questions|Answers|Inference/Types|
 |-----|---------|-------|---------------|
