@@ -44,7 +44,7 @@ Stacking or placing items one over another is a common task in many industrial a
 |3|the color of the block should not fade |child| unique|
 |4|0-3 age prohibited| parent |unique|
 |5|Non breakable| parent |unique|
-
+|6|Machine is not harmful |parent| unique|
 
 ## 1.4 Consolidate the Constraints for both the users
 |Sl.No|List all constraints|User group|Write (Common,Unique,Contradictory)|
