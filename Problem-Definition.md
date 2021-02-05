@@ -28,7 +28,7 @@ Stacking or placing items one over another is a common task in many industrial a
 |-----|----------|--------|----------------|
 |1|how many ways machine can design blocks|2-3 ways |Function|
 |2|How machine works?|The machine can shift block from one place to place |Function|
-|3|Is it harmful for children|0-3 age prohibited |Objective|
+|3|Is it harmful for children|3-5 years of children can play |Objective|
 |4|What are the qualities of the machine?|non breakable and durable| Objective|
 |5|What are the dimensions of the machine?|L=1.5ft, B=1.5ft, h=1.5ft|Constraints|
 |6| What weight of the machine?|2kgs|constraints|
@@ -40,7 +40,7 @@ Stacking or placing items one over another is a common task in many industrial a
 | 1 | The block must look attractive |child| Unique|
 | 2 | Non toxic block| child| unique|
 |3|the color of the block should not fade |child| unique|
-|4|0-3 age prohibited| parent |unique|
+|4|playable for children from the age of 3-5| parent |unique|
 |5|Non breakable| parent |unique|
 |6|Machine is not harmful |parent| unique|
 
