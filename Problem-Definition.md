@@ -33,7 +33,7 @@ Stacking or placing items one over another is a common task in many industrial a
 |5|What are the dimensions of the machine?|L=1.5ft, B=1.5ft, h=1.5ft|Constraints|
 |6| What weight of the machine?|2kgs|constraints|
 |7| what is the cost of a machine? |Rs.4000| Constraints|
-
+|8 |what is your expectation|Low cost high productivity|Objective|
 ## 1.3 Consolidate the objectives for both users
 |Sl.no| List of objectives| user group| Write (common ,unique, contradictory)|
 |-----|-------------------|-----------|--------------------------------------|
