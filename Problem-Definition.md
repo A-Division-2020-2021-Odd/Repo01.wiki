@@ -34,6 +34,7 @@ Stacking or placing items one over another is a common task in many industrial a
 |6| What weight of the machine?|2kgs|constraints|
 |7| what is the cost of a machine? |Rs.4000| Constraints|
 |8 |what is your expectation?|Low cost high productivity|Objective|
+|9|Is machine is hard to use| no it is easy |objective|
 
 ## 1.3 Consolidate the objectives for both users
 |Sl.no| List of objectives| user group| Write (common ,unique, contradictory)|
@@ -45,6 +46,8 @@ Stacking or placing items one over another is a common task in many industrial a
 |5|Non breakable| parent |unique|
 |6|Machine is not harmful |parent| unique|
 |7| low cost high productivity|parent|unique|
+|8|ease to use|parent|unique|
+
 ## 1.4 Consolidate the Constraints for both the users
 |Sl.No|List all constraints|User group|Write (Common,Unique,Contradictory)|
 |-----|--------------------|----------|-----------------------------------|
