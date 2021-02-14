@@ -48,6 +48,7 @@ Design 3:
 
 Design 4:
 |SL.no|Objectives|Justification|
+|-----|----------|-------------|
 |1|Safety| blocks are held by a clamp,which hold block by two side &chances of falling of blocks| 
 |2|Ease of use|It has good good grip to hold & it is controlled by joystick|
 |3|Attractive|Attravtive design which children like|
