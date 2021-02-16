@@ -28,7 +28,9 @@
 3. Motion Control Unit
 
 ## 2.4 Establishing Means - Morphological Chart
-![Screenshot (22)](https://user-images.githubusercontent.com/76802765/106223560-ab1c8c00-6207-11eb-834e-925eb4f98fbb.png)
+![Screenshot (26)](https://user-images.githubusercontent.com/76802765/108085431-539d6d80-709b-11eb-83e7-808725aafd01.png)
+
+
 
 ## 2.5 Concept Generation
 
