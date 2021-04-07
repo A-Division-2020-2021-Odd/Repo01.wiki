@@ -73,4 +73,4 @@ Objective: Design a automatic block stacking machine for small children in which
 
 Constraints: Machine has dimensions of L=1.5ft B=1.5ft H=1.5ft. Machine weight must not exceed 2kg the cost of machine should not exceed 4000INR. Blocks have the dimensions of L=1.5inch, B=1.5 inch, H=1.5inch. Each block must have weight of 10gram. A 3-5 year old child will play with the block.
 
-Function: The machine must gently lift each block and shift it to desirable place as programmed. It can stack 10-15 blocks per minute. The machine should display option to stack vertically or horizontally. Machine is suitable for indoor and outdoor use
+Function: The machine must gently lift each block and shift it to desirable place as programmed. It can stack 10-15 blocks per minute.  Machine is suitable for indoor and outdoor use
