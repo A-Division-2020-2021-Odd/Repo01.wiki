@@ -1,3 +1,4 @@
+# Virtual implementation
 ## a. Image of 3D modeling of each subsystem and assembly of the entire system.
 ### Sub System-1 Gripper.
 
@@ -12,10 +13,21 @@
 ### Assembly of the entire system.
 ![Assembly](https://user-images.githubusercontent.com/76802765/113979316-b7097780-9862-11eb-825b-079b4ec83246.png)
 
-
 ## b. Circuit diagram of each subsystem and entire system.
+![circuit](https://user-images.githubusercontent.com/76802765/113990632-487ee680-986f-11eb-9583-501fa018fee1.jpeg)
+
+![circuit 1](https://user-images.githubusercontent.com/76802765/113990657-4f0d5e00-986f-11eb-90c1-55bfe2ade31a.jpeg)
+
 
 ## c. Flowchart of each subsystem and  entire system.
+![flowchart](https://user-images.githubusercontent.com/76802765/113990699-5af92000-986f-11eb-8c7f-71937da73efb.jpeg)
+
+![flowchart2](https://user-images.githubusercontent.com/76802765/113990791-73693a80-986f-11eb-8eb9-33b82f00778a.jpeg)
+
+![fkowchart 3](https://user-images.githubusercontent.com/76802765/113990823-7bc17580-986f-11eb-910a-105f5475fc80.jpeg)
+
+![entier system flowchart ](https://user-images.githubusercontent.com/76802765/113990863-87ad3780-986f-11eb-99d3-20a29584e5dc.jpeg)
+
 
 ## d. BOM(Bill of material) of the system. 
 
