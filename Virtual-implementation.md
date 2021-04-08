@@ -57,6 +57,7 @@
 
 ## f. Attachments of all the 3D part model (.ipt files) and assembly (.iam files).
 
+[New folder (2).zip](https://github.com/A-Division-2020-2021-Odd/Repo01/files/6277312/New.folder.2.zip)
 
  
 
